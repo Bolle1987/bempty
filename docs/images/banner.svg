@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160">
+<rect width="800" height="160" rx="16" fill="#2E2D36"/>
+<g transform="translate(145.70,-38.74) scale(2.2246)"><path d="M34 62V35.33Q34 30 39.33 30H43Q46 30 47 33L50 42H61.33A14 14 0 0 1 75.33 56V62.67Z" fill="#FCBD19" />
+<path d="M39.33 48.67H61.33A14 14 0 0 1 61.33 76.67H39.33Q34 76.67 34 71.34V54Q34 48.67 39.33 48.67Z" fill="#FFD96F" />
+<path d="M48,56L60,68M60,56L48,68" stroke="#D62F32" stroke-width="5" stroke-linecap="round" />
+</g>
+<text x="346.7" y="102.4" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700">bempty</text>
+</svg>

@@ -1,0 +1,15 @@
+# Copyright (c) 2027 Bolle - https://github.com/Bolle1987
+[package]
+name = "bempty-core"
+version = "0.1.0"
+edition = "2021"
+description = "Scan for empty folders and remove selected folders"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+name = "bempty_core"
+path = "src/lib.rs"
+
+[dependencies]
+windows-recycle = { path = "../crates/windows-recycle" }
